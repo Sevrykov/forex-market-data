@@ -1,5 +1,5 @@
 {
-  "generated_at_utc": "2026-12-25 20:01:38",
+  "generated_at_utc": "2026-12-25 23:58:08",
   "data_status": "OK",
   "pair_count": 7,
   "market_hours_filter": "Standard Forex weekly session: Sunday 17:00 America/New_York to Friday 17:00 America/New_York",
@@ -9,80 +9,24 @@
     "EUR/USD": {
       "symbol": "EUR/USD",
       "data_status": "OK",
-      "fetched_at_utc": "2026-12-25 20:01:38",
+      "fetched_at_utc": "2026-12-25 23:58:07",
       "coverage": {
         "raw_m15_count": 2000,
-        "filtered_closed_market_m15_count": 567,
+        "filtered_closed_market_m15_count": 559,
         "filtered_unfinished_m15_count": 1,
         "filtered_invalid_ohlc_count": 0,
         "duplicate_m15_count": 0,
-        "valid_completed_m15_count": 1432,
+        "valid_completed_m15_count": 1440,
         "first_valid_m15_utc": "2026-12-06 22:00:00",
-        "last_completed_m15_utc": "2026-12-25 19:45:00",
-        "available_h1_count": 358,
+        "last_completed_m15_utc": "2026-12-25 21:45:00",
+        "available_h1_count": 360,
         "available_h4_count": 87,
         "returned_m15_count": 192,
         "returned_h1_count": 120,
         "returned_h4_count": 60
       },
-      "latest_completed_m15_close": 1.07044,
+      "latest_completed_m15_close": 1.0714,
       "last_m15": [
-        {
-          "datetime_utc": "2026-12-23 20:00:00",
-          "open": 1.06729,
-          "high": 1.06742,
-          "low": 1.06719,
-          "close": 1.06733
-        },
-        {
-          "datetime_utc": "2026-12-23 20:15:00",
-          "open": 1.0673,
-          "high": 1.06768,
-          "low": 1.0673,
-          "close": 1.06765
-        },
-        {
-          "datetime_utc": "2026-12-23 20:30:00",
-          "open": 1.06764,
-          "high": 1.06795,
-          "low": 1.06763,
-          "close": 1.06766
-        },
-        {
-          "datetime_utc": "2026-12-23 20:45:00",
-          "open": 1.0677,
-          "high": 1.06781,
-          "low": 1.06754,
-          "close": 1.06756
-        },
-        {
-          "datetime_utc": "2026-12-23 21:00:00",
-          "open": 1.06761,
-          "high": 1.0677,
-          "low": 1.06753,
-          "close": 1.06765
-        },
-        {
-          "datetime_utc": "2026-12-23 21:15:00",
-          "open": 1.06763,
-          "high": 1.06776,
-          "low": 1.06758,
-          "close": 1.0677
-        },
-        {
-          "datetime_utc": "2026-12-23 21:30:00",
-          "open": 1.06768,
-          "high": 1.06771,
-          "low": 1.06754,
-          "close": 1.06757
-        },
-        {
-          "datetime_utc": "2026-12-23 21:45:00",
-          "open": 1.06757,
-          "high": 1.06773,
-          "low": 1.06746,
-          "close": 1.06764
-        },
         {
           "datetime_utc": "2026-12-23 22:00:00",
           "open": 1.06766,
@@ -1370,23 +1314,65 @@
           "high": 1.07082,
           "low": 1.07014,
           "close": 1.07044
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 1.07042,
+          "high": 1.07051,
+          "low": 1.0704,
+          "close": 1.07045
+        },
+        {
+          "datetime_utc": "2026-12-25 20:15:00",
+          "open": 1.07042,
+          "high": 1.07051,
+          "low": 1.07039,
+          "close": 1.07043
+        },
+        {
+          "datetime_utc": "2026-12-25 20:30:00",
+          "open": 1.07042,
+          "high": 1.07053,
+          "low": 1.07037,
+          "close": 1.07042
+        },
+        {
+          "datetime_utc": "2026-12-25 20:45:00",
+          "open": 1.07042,
+          "high": 1.07053,
+          "low": 1.07036,
+          "close": 1.07043
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 1.07043,
+          "high": 1.07333,
+          "low": 1.06944,
+          "close": 1.07296
+        },
+        {
+          "datetime_utc": "2026-12-25 21:15:00",
+          "open": 1.07249,
+          "high": 1.07256,
+          "low": 1.06948,
+          "close": 1.07055
+        },
+        {
+          "datetime_utc": "2026-12-25 21:30:00",
+          "open": 1.0711,
+          "high": 1.07269,
+          "low": 1.07015,
+          "close": 1.07262
+        },
+        {
+          "datetime_utc": "2026-12-25 21:45:00",
+          "open": 1.07251,
+          "high": 1.07342,
+          "low": 1.07013,
+          "close": 1.0714
         }
       ],
       "last_h1": [
-        {
-          "datetime_utc": "2026-12-18 20:00:00",
-          "open": 1.06849,
-          "high": 1.06866,
-          "low": 1.06648,
-          "close": 1.06655
-        },
-        {
-          "datetime_utc": "2026-12-18 21:00:00",
-          "open": 1.06667,
-          "high": 1.06711,
-          "low": 1.06642,
-          "close": 1.06669
-        },
         {
           "datetime_utc": "2026-12-20 22:00:00",
           "open": 1.06719,
@@ -2212,6 +2198,20 @@
           "high": 1.07082,
           "low": 1.07014,
           "close": 1.07044
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 1.07042,
+          "high": 1.07053,
+          "low": 1.07036,
+          "close": 1.07043
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 1.07043,
+          "high": 1.07342,
+          "low": 1.06944,
+          "close": 1.0714
         }
       ],
       "last_h4": [
@@ -2640,80 +2640,24 @@
     "GBP/USD": {
       "symbol": "GBP/USD",
       "data_status": "OK",
-      "fetched_at_utc": "2026-12-25 20:01:38",
+      "fetched_at_utc": "2026-12-25 23:58:07",
       "coverage": {
         "raw_m15_count": 2000,
-        "filtered_closed_market_m15_count": 567,
+        "filtered_closed_market_m15_count": 559,
         "filtered_unfinished_m15_count": 1,
         "filtered_invalid_ohlc_count": 0,
         "duplicate_m15_count": 0,
-        "valid_completed_m15_count": 1432,
+        "valid_completed_m15_count": 1440,
         "first_valid_m15_utc": "2026-12-06 22:00:00",
-        "last_completed_m15_utc": "2026-12-25 19:45:00",
-        "available_h1_count": 358,
+        "last_completed_m15_utc": "2026-12-25 21:45:00",
+        "available_h1_count": 360,
         "available_h4_count": 87,
         "returned_m15_count": 192,
         "returned_h1_count": 120,
         "returned_h4_count": 60
       },
-      "latest_completed_m15_close": 1.27925,
+      "latest_completed_m15_close": 1.2788,
       "last_m15": [
-        {
-          "datetime_utc": "2026-12-23 20:00:00",
-          "open": 1.27476,
-          "high": 1.2748,
-          "low": 1.27455,
-          "close": 1.27478
-        },
-        {
-          "datetime_utc": "2026-12-23 20:15:00",
-          "open": 1.2747,
-          "high": 1.27522,
-          "low": 1.2747,
-          "close": 1.27515
-        },
-        {
-          "datetime_utc": "2026-12-23 20:30:00",
-          "open": 1.27514,
-          "high": 1.27548,
-          "low": 1.27513,
-          "close": 1.27521
-        },
-        {
-          "datetime_utc": "2026-12-23 20:45:00",
-          "open": 1.27523,
-          "high": 1.27545,
-          "low": 1.27509,
-          "close": 1.27511
-        },
-        {
-          "datetime_utc": "2026-12-23 21:00:00",
-          "open": 1.27513,
-          "high": 1.27533,
-          "low": 1.27504,
-          "close": 1.27525
-        },
-        {
-          "datetime_utc": "2026-12-23 21:15:00",
-          "open": 1.27523,
-          "high": 1.27534,
-          "low": 1.27514,
-          "close": 1.27529
-        },
-        {
-          "datetime_utc": "2026-12-23 21:30:00",
-          "open": 1.27527,
-          "high": 1.27541,
-          "low": 1.27527,
-          "close": 1.27531
-        },
-        {
-          "datetime_utc": "2026-12-23 21:45:00",
-          "open": 1.27533,
-          "high": 1.27557,
-          "low": 1.2753,
-          "close": 1.27553
-        },
         {
           "datetime_utc": "2026-12-23 22:00:00",
           "open": 1.2755,
@@ -4001,23 +3945,65 @@
           "high": 1.27969,
           "low": 1.27882,
           "close": 1.27925
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 1.27923,
+          "high": 1.27941,
+          "low": 1.27909,
+          "close": 1.27914
+        },
+        {
+          "datetime_utc": "2026-12-25 20:15:00",
+          "open": 1.27914,
+          "high": 1.27938,
+          "low": 1.27902,
+          "close": 1.27927
+        },
+        {
+          "datetime_utc": "2026-12-25 20:30:00",
+          "open": 1.27923,
+          "high": 1.27931,
+          "low": 1.27909,
+          "close": 1.27911
+        },
+        {
+          "datetime_utc": "2026-12-25 20:45:00",
+          "open": 1.27914,
+          "high": 1.27938,
+          "low": 1.27899,
+          "close": 1.27925
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 1.27923,
+          "high": 1.28225,
+          "low": 1.27806,
+          "close": 1.28195
+        },
+        {
+          "datetime_utc": "2026-12-25 21:15:00",
+          "open": 1.28148,
+          "high": 1.28148,
+          "low": 1.27903,
+          "close": 1.27908
+        },
+        {
+          "datetime_utc": "2026-12-25 21:30:00",
+          "open": 1.27913,
+          "high": 1.28113,
+          "low": 1.27913,
+          "close": 1.28017
+        },
+        {
+          "datetime_utc": "2026-12-25 21:45:00",
+          "open": 1.28009,
+          "high": 1.28174,
+          "low": 1.27832,
+          "close": 1.2788
         }
       ],
       "last_h1": [
-        {
-          "datetime_utc": "2026-12-18 20:00:00",
-          "open": 1.27859,
-          "high": 1.27863,
-          "low": 1.27654,
-          "close": 1.27661
-        },
-        {
-          "datetime_utc": "2026-12-18 21:00:00",
-          "open": 1.27674,
-          "high": 1.27763,
-          "low": 1.27644,
-          "close": 1.27713
-        },
         {
           "datetime_utc": "2026-12-20 22:00:00",
           "open": 1.2779,
@@ -4843,6 +4829,20 @@
           "high": 1.27969,
           "low": 1.27882,
           "close": 1.27925
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 1.27923,
+          "high": 1.27941,
+          "low": 1.27899,
+          "close": 1.27925
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 1.27923,
+          "high": 1.28225,
+          "low": 1.27806,
+          "close": 1.2788
         }
       ],
       "last_h4": [
@@ -5271,80 +5271,24 @@
     "USD/JPY": {
       "symbol": "USD/JPY",
       "data_status": "OK",
-      "fetched_at_utc": "2026-12-25 20:01:38",
+      "fetched_at_utc": "2026-12-25 23:58:07",
       "coverage": {
         "raw_m15_count": 2000,
-        "filtered_closed_market_m15_count": 567,
+        "filtered_closed_market_m15_count": 559,
         "filtered_unfinished_m15_count": 1,
         "filtered_invalid_ohlc_count": 0,
         "duplicate_m15_count": 0,
-        "valid_completed_m15_count": 1432,
+        "valid_completed_m15_count": 1440,
         "first_valid_m15_utc": "2026-12-06 22:00:00",
-        "last_completed_m15_utc": "2026-12-25 19:45:00",
-        "available_h1_count": 358,
+        "last_completed_m15_utc": "2026-12-25 21:45:00",
+        "available_h1_count": 360,
         "available_h4_count": 87,
         "returned_m15_count": 192,
         "returned_h1_count": 120,
         "returned_h4_count": 60
       },
-      "latest_completed_m15_close": 161.89873,
+      "latest_completed_m15_close": 161.89714,
       "last_m15": [
-        {
-          "datetime_utc": "2026-12-23 20:00:00",
-          "open": 161.86498,
-          "high": 161.86824,
-          "low": 161.83525,
-          "close": 161.84442
-        },
-        {
-          "datetime_utc": "2026-12-23 20:15:00",
-          "open": 161.84064,
-          "high": 161.84668,
-          "low": 161.81055,
-          "close": 161.84475
-        },
-        {
-          "datetime_utc": "2026-12-23 20:30:00",
-          "open": 161.83785,
-          "high": 161.86722,
-          "low": 161.81218,
-          "close": 161.8639
-        },
-        {
-          "datetime_utc": "2026-12-23 20:45:00",
-          "open": 161.86064,
-          "high": 161.86064,
-          "low": 161.80667,
-          "close": 161.81774
-        },
-        {
-          "datetime_utc": "2026-12-23 21:00:00",
-          "open": 161.81248,
-          "high": 161.84295,
-          "low": 161.81248,
-          "close": 161.81657
-        },
-        {
-          "datetime_utc": "2026-12-23 21:15:00",
-          "open": 161.81752,
-          "high": 161.82618,
-          "low": 161.81024,
-          "close": 161.82016
-        },
-        {
-          "datetime_utc": "2026-12-23 21:30:00",
-          "open": 161.8186,
-          "high": 161.84627,
-          "low": 161.79962,
-          "close": 161.84289
-        },
-        {
-          "datetime_utc": "2026-12-23 21:45:00",
-          "open": 161.83976,
-          "high": 161.85424,
-          "low": 161.82566,
-          "close": 161.84022
-        },
         {
           "datetime_utc": "2026-12-23 22:00:00",
           "open": 161.83811,
@@ -6632,23 +6576,65 @@
           "high": 162.12057,
           "low": 161.86128,
           "close": 161.89873
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 161.93768,
+          "high": 162.12394,
+          "low": 161.85625,
+          "close": 161.96865
+        },
+        {
+          "datetime_utc": "2026-12-25 20:15:00",
+          "open": 161.95579,
+          "high": 162.12665,
+          "low": 161.88848,
+          "close": 162.06348
+        },
+        {
+          "datetime_utc": "2026-12-25 20:30:00",
+          "open": 162.04558,
+          "high": 162.08039,
+          "low": 161.901,
+          "close": 161.99906
+        },
+        {
+          "datetime_utc": "2026-12-25 20:45:00",
+          "open": 161.91647,
+          "high": 162.12512,
+          "low": 161.89422,
+          "close": 161.94988
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 161.95976,
+          "high": 162.15442,
+          "low": 161.69323,
+          "close": 161.73118
+        },
+        {
+          "datetime_utc": "2026-12-25 21:15:00",
+          "open": 161.82207,
+          "high": 162.0096,
+          "low": 161.79284,
+          "close": 161.87447
+        },
+        {
+          "datetime_utc": "2026-12-25 21:30:00",
+          "open": 161.87377,
+          "high": 162.00321,
+          "low": 161.78826,
+          "close": 161.83928
+        },
+        {
+          "datetime_utc": "2026-12-25 21:45:00",
+          "open": 161.83453,
+          "high": 161.94118,
+          "low": 161.76251,
+          "close": 161.89714
         }
       ],
       "last_h1": [
-        {
-          "datetime_utc": "2026-12-18 20:00:00",
-          "open": 161.66785,
-          "high": 161.88123,
-          "low": 161.66782,
-          "close": 161.87556
-        },
-        {
-          "datetime_utc": "2026-12-18 21:00:00",
-          "open": 161.86508,
-          "high": 161.87301,
-          "low": 161.78213,
-          "close": 161.78466
-        },
         {
           "datetime_utc": "2026-12-20 22:00:00",
           "open": 161.71939,
@@ -7474,6 +7460,20 @@
           "high": 162.12674,
           "low": 161.86128,
           "close": 161.89873
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 161.93768,
+          "high": 162.12665,
+          "low": 161.85625,
+          "close": 161.94988
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 161.95976,
+          "high": 162.15442,
+          "low": 161.69323,
+          "close": 161.89714
         }
       ],
       "last_h4": [
@@ -7902,80 +7902,24 @@
     "USD/CHF": {
       "symbol": "USD/CHF",
       "data_status": "OK",
-      "fetched_at_utc": "2026-12-25 20:01:38",
+      "fetched_at_utc": "2026-12-25 23:58:08",
       "coverage": {
         "raw_m15_count": 2000,
-        "filtered_closed_market_m15_count": 567,
+        "filtered_closed_market_m15_count": 559,
         "filtered_unfinished_m15_count": 1,
         "filtered_invalid_ohlc_count": 0,
         "duplicate_m15_count": 0,
-        "valid_completed_m15_count": 1432,
+        "valid_completed_m15_count": 1440,
         "first_valid_m15_utc": "2026-12-06 22:00:00",
-        "last_completed_m15_utc": "2026-12-25 19:45:00",
-        "available_h1_count": 358,
+        "last_completed_m15_utc": "2026-12-25 21:45:00",
+        "available_h1_count": 360,
         "available_h4_count": 87,
         "returned_m15_count": 192,
         "returned_h1_count": 120,
         "returned_h4_count": 60
       },
-      "latest_completed_m15_close": 0.86373,
+      "latest_completed_m15_close": 0.86368,
       "last_m15": [
-        {
-          "datetime_utc": "2026-12-23 20:00:00",
-          "open": 0.86594,
-          "high": 0.86596,
-          "low": 0.86572,
-          "close": 0.8658
-        },
-        {
-          "datetime_utc": "2026-12-23 20:15:00",
-          "open": 0.86578,
-          "high": 0.86579,
-          "low": 0.86556,
-          "close": 0.86558
-        },
-        {
-          "datetime_utc": "2026-12-23 20:30:00",
-          "open": 0.86557,
-          "high": 0.86557,
-          "low": 0.86534,
-          "close": 0.86547
-        },
-        {
-          "datetime_utc": "2026-12-23 20:45:00",
-          "open": 0.86545,
-          "high": 0.86554,
-          "low": 0.86532,
-          "close": 0.86551
-        },
-        {
-          "datetime_utc": "2026-12-23 21:00:00",
-          "open": 0.86546,
-          "high": 0.86565,
-          "low": 0.86546,
-          "close": 0.86558
-        },
-        {
-          "datetime_utc": "2026-12-23 21:15:00",
-          "open": 0.86556,
-          "high": 0.86567,
-          "low": 0.86553,
-          "close": 0.86558
-        },
-        {
-          "datetime_utc": "2026-12-23 21:30:00",
-          "open": 0.86556,
-          "high": 0.86561,
-          "low": 0.86544,
-          "close": 0.86553
-        },
-        {
-          "datetime_utc": "2026-12-23 21:45:00",
-          "open": 0.86555,
-          "high": 0.8656,
-          "low": 0.86534,
-          "close": 0.86537
-        },
         {
           "datetime_utc": "2026-12-23 22:00:00",
           "open": 0.86537,
@@ -9263,23 +9207,65 @@
           "high": 0.86447,
           "low": 0.86335,
           "close": 0.86373
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 0.86381,
+          "high": 0.86427,
+          "low": 0.86324,
+          "close": 0.8642
+        },
+        {
+          "datetime_utc": "2026-12-25 20:15:00",
+          "open": 0.86409,
+          "high": 0.86423,
+          "low": 0.86333,
+          "close": 0.86379
+        },
+        {
+          "datetime_utc": "2026-12-25 20:30:00",
+          "open": 0.86384,
+          "high": 0.86423,
+          "low": 0.86342,
+          "close": 0.86414
+        },
+        {
+          "datetime_utc": "2026-12-25 20:45:00",
+          "open": 0.86404,
+          "high": 0.86429,
+          "low": 0.86338,
+          "close": 0.86367
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 0.86381,
+          "high": 0.86448,
+          "low": 0.8625,
+          "close": 0.86352
+        },
+        {
+          "datetime_utc": "2026-12-25 21:15:00",
+          "open": 0.86336,
+          "high": 0.86338,
+          "low": 0.86169,
+          "close": 0.86317
+        },
+        {
+          "datetime_utc": "2026-12-25 21:30:00",
+          "open": 0.86286,
+          "high": 0.86288,
+          "low": 0.86174,
+          "close": 0.86244
+        },
+        {
+          "datetime_utc": "2026-12-25 21:45:00",
+          "open": 0.86253,
+          "high": 0.86377,
+          "low": 0.8618,
+          "close": 0.86368
         }
       ],
       "last_h1": [
-        {
-          "datetime_utc": "2026-12-18 20:00:00",
-          "open": 0.8681,
-          "high": 0.86949,
-          "low": 0.86806,
-          "close": 0.86945
-        },
-        {
-          "datetime_utc": "2026-12-18 21:00:00",
-          "open": 0.86937,
-          "high": 0.8696,
-          "low": 0.86906,
-          "close": 0.8693
-        },
         {
           "datetime_utc": "2026-12-20 22:00:00",
           "open": 0.86865,
@@ -10105,6 +10091,20 @@
           "high": 0.86447,
           "low": 0.86311,
           "close": 0.86373
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 0.86381,
+          "high": 0.86429,
+          "low": 0.86324,
+          "close": 0.86367
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 0.86381,
+          "high": 0.86448,
+          "low": 0.86169,
+          "close": 0.86368
         }
       ],
       "last_h4": [
@@ -10533,80 +10533,24 @@
     "AUD/USD": {
       "symbol": "AUD/USD",
       "data_status": "OK",
-      "fetched_at_utc": "2026-12-25 20:01:38",
+      "fetched_at_utc": "2026-12-25 23:58:08",
       "coverage": {
         "raw_m15_count": 2000,
-        "filtered_closed_market_m15_count": 567,
+        "filtered_closed_market_m15_count": 559,
         "filtered_unfinished_m15_count": 1,
         "filtered_invalid_ohlc_count": 0,
         "duplicate_m15_count": 0,
-        "valid_completed_m15_count": 1432,
+        "valid_completed_m15_count": 1440,
         "first_valid_m15_utc": "2026-12-06 22:00:00",
-        "last_completed_m15_utc": "2026-12-25 19:45:00",
-        "available_h1_count": 358,
+        "last_completed_m15_utc": "2026-12-25 21:45:00",
+        "available_h1_count": 360,
         "available_h4_count": 87,
         "returned_m15_count": 192,
         "returned_h1_count": 120,
         "returned_h4_count": 60
       },
-      "latest_completed_m15_close": 0.65168,
+      "latest_completed_m15_close": 0.6514,
       "last_m15": [
-        {
-          "datetime_utc": "2026-12-23 20:00:00",
-          "open": 0.65002,
-          "high": 0.65017,
-          "low": 0.64992,
-          "close": 0.65015
-        },
-        {
-          "datetime_utc": "2026-12-23 20:15:00",
-          "open": 0.65009,
-          "high": 0.65043,
-          "low": 0.65009,
-          "close": 0.65042
-        },
-        {
-          "datetime_utc": "2026-12-23 20:30:00",
-          "open": 0.65039,
-          "high": 0.6506,
-          "low": 0.65037,
-          "close": 0.65037
-        },
-        {
-          "datetime_utc": "2026-12-23 20:45:00",
-          "open": 0.65039,
-          "high": 0.65057,
-          "low": 0.65036,
-          "close": 0.65049
-        },
-        {
-          "datetime_utc": "2026-12-23 21:00:00",
-          "open": 0.6505,
-          "high": 0.65063,
-          "low": 0.65045,
-          "close": 0.65049
-        },
-        {
-          "datetime_utc": "2026-12-23 21:15:00",
-          "open": 0.65048,
-          "high": 0.65065,
-          "low": 0.65047,
-          "close": 0.65063
-        },
-        {
-          "datetime_utc": "2026-12-23 21:30:00",
-          "open": 0.65061,
-          "high": 0.65068,
-          "low": 0.65054,
-          "close": 0.65055
-        },
-        {
-          "datetime_utc": "2026-12-23 21:45:00",
-          "open": 0.65055,
-          "high": 0.65075,
-          "low": 0.65051,
-          "close": 0.65055
-        },
         {
           "datetime_utc": "2026-12-23 22:00:00",
           "open": 0.65058,
@@ -11894,23 +11838,65 @@
           "high": 0.65192,
           "low": 0.65152,
           "close": 0.65168
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 0.65168,
+          "high": 0.65186,
+          "low": 0.65164,
+          "close": 0.65179
+        },
+        {
+          "datetime_utc": "2026-12-25 20:15:00",
+          "open": 0.65176,
+          "high": 0.65188,
+          "low": 0.65156,
+          "close": 0.65168
+        },
+        {
+          "datetime_utc": "2026-12-25 20:30:00",
+          "open": 0.65169,
+          "high": 0.65182,
+          "low": 0.65167,
+          "close": 0.65167
+        },
+        {
+          "datetime_utc": "2026-12-25 20:45:00",
+          "open": 0.65168,
+          "high": 0.65184,
+          "low": 0.65167,
+          "close": 0.65168
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 0.65168,
+          "high": 0.65231,
+          "low": 0.6516,
+          "close": 0.65225
+        },
+        {
+          "datetime_utc": "2026-12-25 21:15:00",
+          "open": 0.65217,
+          "high": 0.65242,
+          "low": 0.65167,
+          "close": 0.65198
+        },
+        {
+          "datetime_utc": "2026-12-25 21:30:00",
+          "open": 0.65198,
+          "high": 0.65269,
+          "low": 0.65163,
+          "close": 0.65251
+        },
+        {
+          "datetime_utc": "2026-12-25 21:45:00",
+          "open": 0.65235,
+          "high": 0.65283,
+          "low": 0.65128,
+          "close": 0.6514
         }
       ],
       "last_h1": [
-        {
-          "datetime_utc": "2026-12-18 20:00:00",
-          "open": 0.64715,
-          "high": 0.64731,
-          "low": 0.64611,
-          "close": 0.64613
-        },
-        {
-          "datetime_utc": "2026-12-18 21:00:00",
-          "open": 0.64617,
-          "high": 0.6464,
-          "low": 0.64605,
-          "close": 0.64611
-        },
         {
           "datetime_utc": "2026-12-20 22:00:00",
           "open": 0.64567,
@@ -12736,6 +12722,20 @@
           "high": 0.65198,
           "low": 0.65152,
           "close": 0.65168
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 0.65168,
+          "high": 0.65188,
+          "low": 0.65156,
+          "close": 0.65168
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 0.65168,
+          "high": 0.65283,
+          "low": 0.65128,
+          "close": 0.6514
         }
       ],
       "last_h4": [
@@ -13164,80 +13164,24 @@
     "USD/CAD": {
       "symbol": "USD/CAD",
       "data_status": "OK",
-      "fetched_at_utc": "2026-12-25 20:01:38",
+      "fetched_at_utc": "2026-12-25 23:58:08",
       "coverage": {
         "raw_m15_count": 2000,
-        "filtered_closed_market_m15_count": 567,
+        "filtered_closed_market_m15_count": 559,
         "filtered_unfinished_m15_count": 1,
         "filtered_invalid_ohlc_count": 0,
         "duplicate_m15_count": 0,
-        "valid_completed_m15_count": 1432,
+        "valid_completed_m15_count": 1440,
         "first_valid_m15_utc": "2026-12-06 22:00:00",
-        "last_completed_m15_utc": "2026-12-25 19:45:00",
-        "available_h1_count": 358,
+        "last_completed_m15_utc": "2026-12-25 21:45:00",
+        "available_h1_count": 360,
         "available_h4_count": 87,
         "returned_m15_count": 192,
         "returned_h1_count": 120,
         "returned_h4_count": 60
       },
-      "latest_completed_m15_close": 1.43474,
+      "latest_completed_m15_close": 1.43568,
       "last_m15": [
-        {
-          "datetime_utc": "2026-12-23 20:00:00",
-          "open": 1.43688,
-          "high": 1.437,
-          "low": 1.43654,
-          "close": 1.43692
-        },
-        {
-          "datetime_utc": "2026-12-23 20:15:00",
-          "open": 1.43687,
-          "high": 1.43687,
-          "low": 1.43641,
-          "close": 1.43654
-        },
-        {
-          "datetime_utc": "2026-12-23 20:30:00",
-          "open": 1.43657,
-          "high": 1.43657,
-          "low": 1.43623,
-          "close": 1.4365
-        },
-        {
-          "datetime_utc": "2026-12-23 20:45:00",
-          "open": 1.4365,
-          "high": 1.43672,
-          "low": 1.43643,
-          "close": 1.43664
-        },
-        {
-          "datetime_utc": "2026-12-23 21:00:00",
-          "open": 1.43659,
-          "high": 1.43666,
-          "low": 1.4362,
-          "close": 1.43662
-        },
-        {
-          "datetime_utc": "2026-12-23 21:15:00",
-          "open": 1.43656,
-          "high": 1.43679,
-          "low": 1.4364,
-          "close": 1.43676
-        },
-        {
-          "datetime_utc": "2026-12-23 21:30:00",
-          "open": 1.43674,
-          "high": 1.43697,
-          "low": 1.43667,
-          "close": 1.43669
-        },
-        {
-          "datetime_utc": "2026-12-23 21:45:00",
-          "open": 1.43674,
-          "high": 1.43684,
-          "low": 1.43666,
-          "close": 1.43668
-        },
         {
           "datetime_utc": "2026-12-23 22:00:00",
           "open": 1.4367,
@@ -14525,23 +14469,65 @@
           "high": 1.43488,
           "low": 1.43438,
           "close": 1.43474
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 1.43475,
+          "high": 1.43488,
+          "low": 1.43455,
+          "close": 1.43475
+        },
+        {
+          "datetime_utc": "2026-12-25 20:15:00",
+          "open": 1.43472,
+          "high": 1.43478,
+          "low": 1.43456,
+          "close": 1.43462
+        },
+        {
+          "datetime_utc": "2026-12-25 20:30:00",
+          "open": 1.43463,
+          "high": 1.43488,
+          "low": 1.43459,
+          "close": 1.43481
+        },
+        {
+          "datetime_utc": "2026-12-25 20:45:00",
+          "open": 1.43482,
+          "high": 1.43489,
+          "low": 1.43462,
+          "close": 1.43484
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 1.43481,
+          "high": 1.4349,
+          "low": 1.43403,
+          "close": 1.43448
+        },
+        {
+          "datetime_utc": "2026-12-25 21:15:00",
+          "open": 1.43462,
+          "high": 1.43576,
+          "low": 1.43264,
+          "close": 1.43551
+        },
+        {
+          "datetime_utc": "2026-12-25 21:30:00",
+          "open": 1.43505,
+          "high": 1.43568,
+          "low": 1.43317,
+          "close": 1.43398
+        },
+        {
+          "datetime_utc": "2026-12-25 21:45:00",
+          "open": 1.43384,
+          "high": 1.43586,
+          "low": 1.43275,
+          "close": 1.43568
         }
       ],
       "last_h1": [
-        {
-          "datetime_utc": "2026-12-18 20:00:00",
-          "open": 1.44188,
-          "high": 1.44272,
-          "low": 1.44158,
-          "close": 1.44271
-        },
-        {
-          "datetime_utc": "2026-12-18 21:00:00",
-          "open": 1.44265,
-          "high": 1.44297,
-          "low": 1.44151,
-          "close": 1.44236
-        },
         {
           "datetime_utc": "2026-12-20 22:00:00",
           "open": 1.44253,
@@ -15367,6 +15353,20 @@
           "high": 1.43495,
           "low": 1.43418,
           "close": 1.43474
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 1.43475,
+          "high": 1.43489,
+          "low": 1.43455,
+          "close": 1.43484
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 1.43481,
+          "high": 1.43586,
+          "low": 1.43264,
+          "close": 1.43568
         }
       ],
       "last_h4": [
@@ -15795,80 +15795,24 @@
     "NZD/USD": {
       "symbol": "NZD/USD",
       "data_status": "OK",
-      "fetched_at_utc": "2026-12-25 20:01:38",
+      "fetched_at_utc": "2026-12-25 23:58:08",
       "coverage": {
         "raw_m15_count": 2000,
-        "filtered_closed_market_m15_count": 567,
+        "filtered_closed_market_m15_count": 559,
         "filtered_unfinished_m15_count": 1,
         "filtered_invalid_ohlc_count": 0,
         "duplicate_m15_count": 0,
-        "valid_completed_m15_count": 1432,
+        "valid_completed_m15_count": 1440,
         "first_valid_m15_utc": "2026-12-06 22:00:00",
-        "last_completed_m15_utc": "2026-12-25 19:45:00",
-        "available_h1_count": 358,
+        "last_completed_m15_utc": "2026-12-25 21:45:00",
+        "available_h1_count": 360,
         "available_h4_count": 87,
         "returned_m15_count": 192,
         "returned_h1_count": 120,
         "returned_h4_count": 60
       },
-      "latest_completed_m15_close": 0.53915,
+      "latest_completed_m15_close": 0.53901,
       "last_m15": [
-        {
-          "datetime_utc": "2026-12-23 20:00:00",
-          "open": 0.53738,
-          "high": 0.53744,
-          "low": 0.53732,
-          "close": 0.53739
-        },
-        {
-          "datetime_utc": "2026-12-23 20:15:00",
-          "open": 0.53739,
-          "high": 0.53766,
-          "low": 0.53739,
-          "close": 0.53762
-        },
-        {
-          "datetime_utc": "2026-12-23 20:30:00",
-          "open": 0.53761,
-          "high": 0.53776,
-          "low": 0.53756,
-          "close": 0.53756
-        },
-        {
-          "datetime_utc": "2026-12-23 20:45:00",
-          "open": 0.53758,
-          "high": 0.53766,
-          "low": 0.53753,
-          "close": 0.53756
-        },
-        {
-          "datetime_utc": "2026-12-23 21:00:00",
-          "open": 0.53756,
-          "high": 0.5377,
-          "low": 0.53753,
-          "close": 0.53764
-        },
-        {
-          "datetime_utc": "2026-12-23 21:15:00",
-          "open": 0.53763,
-          "high": 0.53771,
-          "low": 0.5376,
-          "close": 0.5377
-        },
-        {
-          "datetime_utc": "2026-12-23 21:30:00",
-          "open": 0.53768,
-          "high": 0.53772,
-          "low": 0.53762,
-          "close": 0.53762
-        },
-        {
-          "datetime_utc": "2026-12-23 21:45:00",
-          "open": 0.53763,
-          "high": 0.5378,
-          "low": 0.53759,
-          "close": 0.53775
-        },
         {
           "datetime_utc": "2026-12-23 22:00:00",
           "open": 0.53776,
@@ -17156,23 +17100,65 @@
           "high": 0.53952,
           "low": 0.53892,
           "close": 0.53915
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 0.53916,
+          "high": 0.53942,
+          "low": 0.53914,
+          "close": 0.53926
+        },
+        {
+          "datetime_utc": "2026-12-25 20:15:00",
+          "open": 0.53925,
+          "high": 0.53937,
+          "low": 0.53915,
+          "close": 0.53928
+        },
+        {
+          "datetime_utc": "2026-12-25 20:30:00",
+          "open": 0.53927,
+          "high": 0.53936,
+          "low": 0.53913,
+          "close": 0.53916
+        },
+        {
+          "datetime_utc": "2026-12-25 20:45:00",
+          "open": 0.53917,
+          "high": 0.5395,
+          "low": 0.53897,
+          "close": 0.53924
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 0.53921,
+          "high": 0.53978,
+          "low": 0.53914,
+          "close": 0.53972
+        },
+        {
+          "datetime_utc": "2026-12-25 21:15:00",
+          "open": 0.53961,
+          "high": 0.53982,
+          "low": 0.53943,
+          "close": 0.53956
+        },
+        {
+          "datetime_utc": "2026-12-25 21:30:00",
+          "open": 0.53954,
+          "high": 0.5401,
+          "low": 0.53925,
+          "close": 0.53969
+        },
+        {
+          "datetime_utc": "2026-12-25 21:45:00",
+          "open": 0.53963,
+          "high": 0.53981,
+          "low": 0.53893,
+          "close": 0.53901
         }
       ],
       "last_h1": [
-        {
-          "datetime_utc": "2026-12-18 20:00:00",
-          "open": 0.53618,
-          "high": 0.53631,
-          "low": 0.53534,
-          "close": 0.53536
-        },
-        {
-          "datetime_utc": "2026-12-18 21:00:00",
-          "open": 0.53539,
-          "high": 0.5356,
-          "low": 0.53526,
-          "close": 0.53541
-        },
         {
           "datetime_utc": "2026-12-20 22:00:00",
           "open": 0.53534,
@@ -17998,6 +17984,20 @@
           "high": 0.53953,
           "low": 0.53892,
           "close": 0.53915
+        },
+        {
+          "datetime_utc": "2026-12-25 20:00:00",
+          "open": 0.53916,
+          "high": 0.5395,
+          "low": 0.53897,
+          "close": 0.53924
+        },
+        {
+          "datetime_utc": "2026-12-25 21:00:00",
+          "open": 0.53921,
+          "high": 0.5401,
+          "low": 0.53893,
+          "close": 0.53901
         }
       ],
       "last_h4": [
